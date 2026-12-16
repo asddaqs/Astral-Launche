@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/asddaqs/Astral-Launche/releases/download/1.5.0/AstralLauncher.exe",
-  "sha256": "2939a0a2059d8adca61f871b1a51c6bebb44fb004e54d33cf248d9cb93d511da",
-  "size": 8835584,
-  "releaseNotes": "新增模组管理、实例变更记录、联机环境同步、资源包与光影管理、启动性能报告，优化皮肤与配方预览缓存，修复 EasyTier 组件依赖。"
+  "version": "1.6.0",
+  "url": "https://github.com/asddaqs/Astral-Launche/releases/download/1.6.0/AstralLauncher.exe",
+  "sha256": "9a5557cac58e47bae0efa0c4d0be5a8f5d028ade6be5f53d4bd42c55afa787ba",
+  "size": 8838144,
+  "releaseNotes": "修复四种模组加载器的版本选择、长列表空白、游戏版本搜索和配方筛选错位，优化皮肤库缩略图加载与缓存复用。"
 }
